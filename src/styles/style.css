@@ -1,1 +1,41 @@
+.rating {
+    display: flex;
+    flex-direction: row-reverse;
+    /* Allows coloring previous stars */
+    justify-content: flex-end;
+}
 
+.rating input {
+    display: none;
+    /* Hide the radio buttons */
+}
+
+.rating label {
+    font-size: 2em;
+    color: #ccc;
+    /* Unselected star color */
+    cursor: pointer;
+}
+
+/* Color stars on hover and check */
+.rating input:checked~label,
+.rating label:hover,
+.rating label:hover~label {
+    color: #f2c265;
+    /* Selected/Hovered star color */
+}
+
+/* Add CSS styles for the card container with vertical scrolling */
+.card-container {
+    max-height: 350px;
+    /* Adjust the maximum height as needed */
+    overflow-y: auto;
+}
+
+/* Style the individual cards as needed */
+.card {
+    width: 45%;
+    /* Adjust the width as per your design, leaving a little space for margins */
+    margin: 2%;
+    /* Add margin between cards */
+}
